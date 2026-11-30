@@ -1,0 +1,40 @@
+<div class="space-y-2">
+    <div class="flex justify-between text-xs">
+        <span class="font-semibold text-zinc-300 uppercase tracking-wider">
+            Color
+        </span>
+        <span id="selected-color-name" class="font-mono text-lime-400">
+            Carbon Black
+        </span>
+    </div>
+    <div
+        class="flex items-center gap-3"
+        role="radiogroup"
+        aria-label="Selecciona un color"
+    >
+        <!-- Negro Carbón -->
+        <button
+            type="button"
+            data-color="Carbon Black"
+            class="color-btn cursor-pointer w-9 h-9 rounded-full bg-zinc-950 border-2 border-lime-400 ring-2 ring-lime-400/30 flex items-center justify-center transition active:scale-95"
+            aria-label="Color Negro Carbón"
+            aria-checked="true"
+        ></button>
+        <!-- Verde Oliva / Cyber Olive -->
+        <button
+            type="button"
+            data-color="Cyber Olive"
+            class="color-btn cursor-pointer w-9 h-9 rounded-full bg-zinc-700 border-2 border-transparent hover:border-zinc-500 transition active:scale-95"
+            aria-label="Color Cyber Olive"
+            aria-checked="false"
+        ></button>
+        <!-- Gris Lunar / Stealth Titanium -->
+        <button
+            type="button"
+            data-color="Stealth Titanium"
+            class="color-btn cursor-pointer w-9 h-9 rounded-full bg-zinc-500 border-2 border-transparent hover:border-zinc-400 transition active:scale-95"
+            aria-label="Color Stealth Titanium"
+            aria-checked="false"
+        ></button>
+    </div>
+</div>

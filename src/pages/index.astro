@@ -21,6 +21,13 @@ import Footer from "../components/Footer.astro";
 import ProductModal from "../components/ProductModal.astro";
 import ProductModalContent from "../components/ProductModalContent.astro";
 import ProductModalHeader from "../components/ProductModalHeader.astro";
+import ProductModalBody from "../components/ProductModalBody.astro";
+import ProductModalImage from "../components/ProductModalImage.astro";
+import ProductModalTitleAndPrices from "../components/ProductModalTitleAndPrices.astro";
+import ProductModalColorsSelector from "../components/ProductModalColorsSelector.astro";
+import ProductModalSizesSelector from "../components/ProductModalSizesSelector.astro";
+import ProductModalSpecifications from "../components/ProductModalSpecifications.astro";
+import ProductModalFooter from "../components/ProductModalFooter.astro";
 ---
 
 <Layout>
@@ -51,6 +58,14 @@ import ProductModalHeader from "../components/ProductModalHeader.astro";
 	<ProductModal>
 		<ProductModalContent>
 			<ProductModalHeader />
+			<ProductModalBody>
+				<ProductModalImage />
+				<ProductModalTitleAndPrices />
+				<ProductModalColorsSelector />
+				<ProductModalSizesSelector />
+				<ProductModalSpecifications />
+			</ProductModalBody>
+			<ProductModalFooter />
 		</ProductModalContent>
 	</ProductModal>
 </Layout>
