@@ -1,10 +1,12 @@
 // @ts-check
 import { defineConfig, fontProviders } from 'astro/config';
 
+import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+    integrations: [react()],
     fonts: [
         {
             name: 'Plus Jakarta Sans',
@@ -22,6 +24,9 @@ export default defineConfig({
         },
     ],
     vite: {
-        plugins: [tailwindcss()]
+        plugins: [tailwindcss()],
+        optimizeDeps: {
+            include: ['react', 'react-dom', 'react-dom/client'],
+        },
     }
 });
